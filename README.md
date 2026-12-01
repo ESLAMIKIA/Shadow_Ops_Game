@@ -1,4 +1,5 @@
-![Uploading Capture.PNG…]()
+
+
 # 🎯 SHADOW OPS — Enhanced FPS
 
 <p align="center">
@@ -13,27 +14,11 @@
   <img src="https://img.shields.io/badge/Assets-None-orange?style=for-the-badge" />
 </p>
 
----
-
-## ⚡ About
-# 🎯 SHADOW OPS — Enhanced FPS
-
-<p align="center">
-  <strong>A futuristic first-person shooter built entirely with Python and Pygame.</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pygame-2.x-green?style=for-the-badge&logo=pygame&logoColor=white" />
-  <img src="https://img.shields.io/badge/Game-FPS-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Engine-Raycasting-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Assets-None-orange?style=for-the-badge" />
-</p>
 
 ---
 
 ## ⚡ About
-
+<img width="1099" height="703" alt="Capture" src="https://github.com/user-attachments/assets/da8c516f-dca3-4c5b-a43a-74ab5d52bef4" />
 **SHADOW OPS** is a fast-paced, first-person shooter built with Python and Pygame using a custom raycasting rendering system.
 
 Explore a maze-like battlefield, fight hostile soldiers, survive enemy attacks, manage your ammunition, and push your score as high as possible.
