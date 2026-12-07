@@ -1,7 +1,4 @@
 
-
-# 🎯 SHADOW OPS — Enhanced FPS
-
 <p align="center">
   <strong>A futuristic first-person shooter built entirely with Python and Pygame.</strong>
 </p>
